@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Double Take — Kaushik Kumar's 2026 Bug Cinema</title>
+<meta name="description" content="Four bugs from my 2026 pull requests, retold in playable pixel art. Run the bugs, rewind with the patches, keep an executable ticket.">
+<meta property="og:title" content="Double Take — Four bugs. Four playable films.">
+<meta property="og:description" content="A pixel cinema of my 2026 pull requests. Try an experiment and take a runnable ticket home.">
+<meta property="og:image" content="https://double-take-kk26.kaushik-kuma-7871.chatgpt.site/cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#101011">
+<link rel="icon" href="camera.svg">
+<link rel="stylesheet" href="cinema.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="#reel-1" id="home"><img src="camera.svg" alt="" width="42" height="36">Double Take</a>
+  <span class="season">2026 Bug Cinema</span>
+  <nav aria-label="Cinema">
+    <button id="about">About</button>
+    <button id="sound" aria-label="Sound" aria-pressed="false"></button>
+    <button id="ticket" class="outline"></button>
+  </nav>
+</header>
+<main>
+  <section id="stage" aria-label="Interactive film">
+    <canvas id="screen" aria-hidden="true"></canvas>
+    <div id="tools"><button id="motion"></button><button id="expand"></button></div>
+    <div class="copy" id="copy">
+      <div id="slate" class="small"></div>
+      <div aria-live="polite" aria-atomic="true">
+        <h1></h1>
+        <p id="caption"></p>
+      </div>
+      <div id="output" hidden></div>
+      <div class="actions" id="actions"></div>
+    </div>
+    <div id="transport" hidden>
+      <button id="pause" class="icon"></button>
+      <input aria-label="Film position" type="range" min="0" max="1000" step="1" value="0" id="seek">
+      <span id="time" class="mono"></span>
+      <button id="skip">Skip</button>
+      <button id="closePlay" class="icon" aria-label="Exit playback" title="Exit playback"></button>
+    </div>
+  </section>
+  <section class="collection" aria-labelledby="reelsLabel">
+    <div class="row"><h2 id="reelsLabel">All reels</h2><span><span class="mobileHide">Four pull requests from my 2026</span> <i>/</i> <strong>Kaushik Kumar</strong></span></div>
+    <div id="reels"></div>
+  </section>
+  <footer><span>Double Take &nbsp; / &nbsp; 2026</span><button id="credits">Credits &amp; sources</button></footer>
+</main>
+<dialog id="modal" aria-labelledby="modalTitle">
+  <form method="dialog"><button aria-label="Close" class="icon" id="closeModal"></button></form>
+  <div id="body"></div>
+</dialog>
+<noscript>Double Take needs JavaScript to project the films and run the interactive tests.</noscript>
+<script src="models.js"></script>
+<script src="projection.js"></script>
+<script src="stories.js"></script>
+<script src="ticket.js"></script>
+<script src="cinema.js"></script>
+</body></html>
